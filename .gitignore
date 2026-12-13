@@ -1,0 +1,28 @@
+# Veri ve ciktilar (lisansli / kisisel / buyuk)
+cikti_*/
+veri/*
+!veri/kur_aylik.csv
+*.json
+*.zip
+*.parquet
+Price_Data/
+gdelt/girdi/
+gdelt/cikti/
+wayback/ham/
+wayback/*.durum
+siniflandir/cikti/
+rapor/*.csv
+rapor/kart_data.json
+rapor/soylenti_karti.html
+telegram/
+
+# Anahtarlar ve oturumlar
+.env
+*.session
+*.session-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
